@@ -1,0 +1,278 @@
+{
+    "falcon_gun" : {
+        "sounds": [
+            "suit/falcon_gun"
+        ],
+        "category": "player"
+    },
+    "scream" : {
+        "sounds": [
+            "suit/scream"
+        ],
+        "category": "player"
+    },
+           "shot_rocket" : {
+        "sounds": [
+            "suit/shot_rocket"
+        ],
+        "category": "player"
+    },
+         "blades_on" : {
+        "sounds": [
+            "suit/blades_on"
+        ],
+        "category": "player"
+    },
+        "blades_off" : {
+        "sounds": [
+            "suit/blades_off"
+        ],
+        "category": "player"
+    },
+    "venom_r" : {
+        "sounds": [
+            "suit/venom_r"
+        ],
+        "category": "player"
+    },
+        "venom_spike" : {
+        "sounds": [
+            "suit/venom_spike"
+        ],
+        "category": "player"
+    },
+    "wolverine_claws_enable" : {
+        "sounds": [
+            "suit/wolverine_claws_enable"
+        ],
+        "category": "player"
+    },
+    "wolverine_claws_disable" : {
+        "sounds": [
+            "suit/wolverine_claws_disable"
+        ],
+        "category": "player"
+    },
+    "mp5_charge" : {
+        "sounds": [
+            "suit/mp5_charge"
+        ],
+        "category": "player"
+    },
+    "mp5_stop" : {
+        "sounds": [
+            "suit/mp5_stop"
+        ],
+        "category": "player"
+    },
+    "mp5_guns" : {
+        "sounds": [
+            "suit/mp5_guns"
+        ],
+        "category": "player"
+    },
+    "wolverine_claws_hit" : {
+        "sounds": [
+            "suit/wolverine_claws_hit"
+        ],
+        "category": "player"
+    },
+    "cigareta" : {
+        "sounds": [
+            "suit/cigareta"
+        ],
+        "category": "player"
+    },
+    "cigareta2" : {
+        "sounds": [
+            "suit/cigareta2"
+        ],
+        "category": "player"
+    },
+    "jump_kick" : {
+        "sounds": [
+            "suit/jump_kick"
+        ],
+        "category": "player"
+    },
+    "rage_claws" : {
+        "sounds": [
+            "suit/rage_claws"
+        ],
+        "category": "player"
+    },
+    "claws_uppercut" : {
+        "sounds": [
+            "suit/claws_uppercut"
+        ],
+        "category": "player"
+    },
+    "spin_attack" : {
+        "sounds": [
+            "suit/spin_attack"
+        ],
+        "category": "player"
+    },
+      "loki_in" : {
+        "sounds": [
+            "suit/loki_in"
+        ],
+        "category": "player"
+    },
+    "destroyer_charge" : {
+        "sounds": [
+            "suit/destroyer_charge"
+        ],
+        "category": "player"
+    },
+    "destroyer_shoot" : {
+        "sounds": [
+            "suit/destroyer_shoot"
+        ],
+        "category": "player"
+    },
+    "destroyer_stop" : {
+        "sounds": [
+            "suit/destroyer_stop"
+        ],
+        "category": "player"
+    },
+    "tesseract_teleport" : {
+        "sounds": [
+            "suit/tesseract_teleport"
+        ],
+        "category": "player"
+    },
+    "suit.thor.thor_tornado" : {
+        "sounds": [
+            "suit/thor/thor_tornado"
+             ],
+        "category": "player"
+    },
+    "throw" : {
+        "sounds": [
+            "suit/throw"
+             ],
+        "category": "player"
+    },
+    "return" : {
+        "sounds": [
+            "suit/return"
+             ],
+        "category": "player"
+         },
+    "loki_armor" : {
+        "sounds": [
+            "suit/loki_armor"
+             ],
+        "category": "player"
+    },
+     "bifrost" : {
+        "sounds": [
+            "suit/bifrost"
+             ],
+        "category": "player"
+    },
+    "suit.thor.mjolnir.landing" : {
+        "sounds": [
+            "suit/thor/mjolnir/landing"
+             ],
+        "category": "player"
+    },
+    "suit.thor.super_jump": {
+      "category": "player",
+      "sounds": [
+        "suit/thor/super_jump"
+      ]
+    },
+      "suit.thor.mjolnir.spin.loop": {
+      "category": "player",
+      "sounds": [
+        "suit/thor/mjolnir/spin_loop"
+         ]
+    },
+      "punisher_scream" : {
+        "sounds": [
+            "suit/punisher_scream"
+        ],
+        "category": "player"
+    },
+      "punisher_shoot" : {
+        "sounds": [
+            "suit/punisher_shoot"
+        ],
+        "category": "player"
+         },
+      "suit.red_guardian.red_guardian_jump" : {
+        "sounds": [
+            "suit/red_guardian/red_guardian_jump"
+        ],
+        "category": "player"
+         },
+      "suit.red_guardian.red_guardian_jump_kick" : {
+        "sounds": [
+            "suit/red_guardian/red_guardian_jump_kick"
+        ],
+        "category": "player"
+         },
+      "suit.red_guardian.red_guardian_time" : {
+        "sounds": [
+            "suit/red_guardian/red_guardian_time"
+        ],
+        "category": "player"
+     },
+      "suit.red_guardian.red_guardian_shield_knockback" : {
+        "sounds": [
+            "suit/red_guardian/red_guardian_shield_knockback"
+        ],
+        "category": "player"
+         },
+      "suit.red_guardian.red_guardian_fight" : {
+        "sounds": [
+            "suit/red_guardian/red_guardian_shield_fight"
+        ],
+        "category": "player"
+         },
+      "suit.cyclop.cyclop_ult" : {
+        "sounds": [
+            "suit/cyclop/cyclop_ult"
+        ],
+        "category": "player"
+        },
+      
+      "cyclop_ult" : {
+        "sounds": [
+            "suit/cyclop_ult"
+             ],
+        "category": "player"
+            },
+     "red_guardian_shield_knockback" : {
+        "sounds": [
+            "suit/red_guardian_shield_knockback"
+             ],
+        "category": "player"
+     },
+        "red_guardian_fight" : {
+        "sounds": [
+            "suit/red_guardian_fight"
+        ],
+        "category": "player"
+         },
+         "red_guardian_jump_kick" : {
+        "sounds": [
+            "suit/red_guardian_jump_kick"
+        ],
+        "category": "player"
+},
+        "optic_blast" : {
+        "sounds": [
+            "suit/optic_blast"
+        ],
+        "category": "player"
+        
+        
+
+        
+    }
+}
+   
